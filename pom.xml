@@ -111,7 +111,7 @@
     <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
     <depgraph-maven-plugin.version>4.0.6</depgraph-maven-plugin.version>
     <sortpom-maven-plugin.version>4.0.0</sortpom-maven-plugin.version>
-    <git-commit-id-maven-plugin.version>10.0.1</git-commit-id-maven-plugin.version>
+    <git-commit-id-maven-plugin.version>10.0.2</git-commit-id-maven-plugin.version>
     <dependency-check-maven.version>13.0.0</dependency-check-maven.version>
     <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
     <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
