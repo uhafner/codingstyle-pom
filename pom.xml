@@ -55,7 +55,7 @@
 
     <pmd.skip>false</pmd.skip>
 
-    <codingstyle.config.version>7.9.0</codingstyle.config.version>
+    <codingstyle.config.version>7.10.0</codingstyle.config.version>
     <codingstyle.library.version>${codingstyle.config.version}</codingstyle.library.version>
 
     <!-- Project Dependencies Configuration -->
@@ -711,7 +711,7 @@
           <failThreshold>Low</failThreshold>
           <effort>Max</effort>
           <relaxed>false</relaxed>
-          <excludeFilterFile>spotbugs-exclusion-filter.xml</excludeFilterFile>
+          <excludeFilterFile>codingstyle/spotbugs-exclusion-filter.xml</excludeFilterFile>
           <includeTests>true</includeTests>
           <plugins>
             <plugin>
