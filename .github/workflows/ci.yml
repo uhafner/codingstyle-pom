@@ -26,7 +26,15 @@ jobs:
           distribution: 'temurin'
           java-version: '${{ matrix.jdk }}'
           check-latest: true
-          cache: 'maven'
+      - name: Cache Maven repository and wrapper
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/.m2/repository
+            ~/.m2/wrapper
+          key: maven-${{ runner.os }}-${{ hashFiles('**/pom.xml', '.mvn/wrapper/maven-wrapper.properties') }}
+          restore-keys: |
+            maven-${{ runner.os }}-
       - name: Build with Maven
         env:
           BROWSER: chrome-container
